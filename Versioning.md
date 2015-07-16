@@ -2,4 +2,4 @@ This program will be using a very simple system of versioning. Since I can't rea
 
 This is a list of the configuration files and the form in which they are stored:
 
-1. Headers, a versioning label, `client_key`, `secret_key`, `telegram_id`, and recipients.
+1. Headers, a versioning label, `client_key`, `secret_key`, `telegram_id`, `recruitmentFlag`, and recipients.
