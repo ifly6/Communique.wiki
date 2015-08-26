@@ -1,4 +1,4 @@
-Communiqué will start with this screen.
+# Starting with Communiqué
 
 ![](https://cloud.githubusercontent.com/assets/984052/9506637/4fd0c980-4c17-11e5-9aa6-74daefef4160.png)
 
@@ -15,3 +15,37 @@ Third, on the top, there are three menus. There are again, three:
 * **File** — This menu deals with file manipulation (something quite helpful when seeking integration with Marconi)
 * **Commands** — This menu deals with helping you deal with information more readily, providing ways to import keys, recipients, and prowling into the internal functions of Communiqué.
 * **Help** — This menu does not really do anything except tell you about Communiqué.
+
+- - -
+
+# Communiqué's Recipient Syntax
+
+Communiqué allows you to specify your recipients in four ways:
+
+1. Naturally, there is the standard method of simply just spelling the nation out. There is no syntax for this.
+2. Then, there is a way of negating a nation from the entire list. If negated, it will not show up in the results, even if another specification puts it there. Do this by using the `/`.
+3. This helps with the issue of specifying certain parts of a group. For example, if I ask for all WA delegates, then I would put in the tag `WA:delegates`. Or, if I wanted all the people in a region, I would write `region:europe` (or whatever region you're looking at).
+4. Lastly, and probably most powerfully, you can specify overlapping groups. Thus, if I want _only_ the WA members in a region, then I would say `WA:members->region:europe` or, if I need the delegate of a region, `WA:delegates->region:europe`.
+
+So, if I want to send a telegram to myself; but not the nation of Cambigta; all members of the Rejected Realms who are in the World Assembly, except their Delegate; and everyone in the region of Nordic Council, I would write:
+
+    imperium_anglorum
+    /cambigta
+    region->nordic council
+    wa:members->region:the rejected realms
+    /wa:delegates->region:the rejected realms
+
+- - -
+
+# Save Scumming with Communiqué
+
+Because NationStates has quite stringent spam rules which state that no nation may send out more than one campaign telegram for their proposal to the same person, Communiqué is built to track your recipients and prevent any such problems.
+
+When your sending-run ends, Communiqué will automatically update your Code pane using the negation symbol to show that certain nations were already sent to. Then, you can save this using the save dialogue and reload it later if you want to continue your campaign.
+
+So, if I have run a campaign for lets say, the Housecat Memorandum, I will have a output file which shows:
+
+    wa:delegates
+    .... every single Delegate to which this telegram was sent, prefixed with a '/' ....
+
+(along with the saved client key, secret key, and telegram ID).
