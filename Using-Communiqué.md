@@ -1,5 +1,7 @@
 # Starting with Communiqué
 
+Note that to run Communiqué, you will need Java 8 or above.
+
 ![](https://cloud.githubusercontent.com/assets/984052/9506637/4fd0c980-4c17-11e5-9aa6-74daefef4160.png)
 
 First, we need to familiarise ourselves with the tab interface. There are three tabs:
@@ -15,8 +17,6 @@ Third, on the top, there are three menus. There are again, three:
 * **File** — This menu deals with file manipulation (something quite helpful when seeking integration with Marconi)
 * **Commands** — This menu deals with helping you deal with information more readily, providing ways to import keys, recipients, and prowling into the internal functions of Communiqué.
 * **Help** — This menu does not really do anything except tell you about Communiqué.
-
-- - -
 
 # Communiqué's Recipient Syntax
 
@@ -35,8 +35,6 @@ So, if I want to send a telegram to myself; but not the nation of Cambigta; all 
     wa:members->region:the rejected realms
     /wa:delegates->region:the rejected realms
 
-- - -
-
 # Save Scumming with Communiqué
 
 Because NationStates has quite stringent spam rules which state that no nation may send out more than one campaign telegram for their proposal to the same person, Communiqué is built to track your recipients and prevent any such problems.
@@ -48,4 +46,4 @@ So, if I have run a campaign for lets say, the Housecat Memorandum, I will have 
     wa:delegates
     .... every single Delegate to which this telegram was sent, prefixed with a '/' ....
 
-(along with the saved client key, secret key, and telegram ID).
+(along with the saved client key, secret key, and telegram ID). 
