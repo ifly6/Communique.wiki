@@ -12,7 +12,7 @@ A better way to launch Marconi, if you are on a Linux machine, is:
 
 Then, use Control-A-D to leave the screen and leave it running in the background. Type `screen -r` to check on its progress and again use Control-A-D to detach the screen and leave it running in the background.
 
-Note that _Marconi must have a configuration file to operate_ and that it does not generate configuration files.
+Note that Marconi **must** have a configuration file to run and that it **does not** generate configuration files.
 
 # Getting Your Configuration File
 
