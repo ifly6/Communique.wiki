@@ -6,7 +6,7 @@ The correct syntax to launch Marconi is:
 
     java -jar Marconi_xyz.jar Communiqué_configuration_file.txt
 
-A better way to launch Marconi, if you are on a Linux machine is:
+A better way to launch Marconi, if you are on a Linux machine, is:
 
     screen java -jar Marconi_xyz.jar Communiqué_configuration_file.txt
 
