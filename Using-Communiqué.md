@@ -6,21 +6,21 @@ Note that to run Communiqué, you will need Java 8 or above.
 
 First, we need to familiarise ourselves with the tab interface. There are three tabs:
 
-* **Log** — This pane tells you what Communiqué is doing. If there is a bug, _please_ send us a copy of your log. It would be extremely helpful.
-* **Code** — This pane is where you list the recipients to which Communiqué will send telegrams. We will talk about the Communiqué syntax later.
-* **Recipients** — This pane is where Communiqué tells you what it believes you told it. Most of the time, it will be correct. If there is something wrong, report it to us using the Issues feature. Also, it will give you an estimate on how long your telegram should take (quite helpful).
+* **Log** – This pane tells you what Communiqué is doing. If there is a bug, _please_ send us a copy of your log. It would be extremely helpful.
+* **Code** – This pane is where you list the recipients to which Communiqué will send telegrams. We will talk about the Communiqué syntax later.
+* **Recipients** – This pane is where Communiqué tells you what it believes you told it. Most of the time, it will be correct. If there is something wrong, report it to us using the Issues feature. Also, it will give you an estimate on how long your telegram should take (quite helpful).
 
 Second, there are a few buttons and buttons on the bottom of the screen. They are vital to Communiqué's operation. There are six:
 
-* The first three are the boxes in which you put your Client key, Secret key, and Telegram ID (in that order). 
-* Also, there is a checkbox which specifies the relevant telegram-rate for your telegrams (either 180 seconds or 30 seconds). 
-* There are two more buttons, 'Parse' and 'Send'. Parse will parse the Communiqué Code for you and tell you what Communiqué thinks. Send will... send.
+* **Key Boxes** – The first three are the boxes in which you put your Client key, Secret key, and Telegram ID (in that order). 
+* **Recruitment Setting** – Also, there is a checkbox which specifies the relevant telegram-rate for your telegrams (either 180 seconds if checked or 30 seconds if not checked). 
+* **Execution** – There are two more buttons, 'Parse' and 'Send'. Parse will parse the Communiqué Code for you and tell you what Communiqué thinks. Send will... send.
 
 Third, on the top, there are three menus. There are again, three:
 
-* **File** — This menu deals with file manipulation (something quite helpful when seeking integration with Marconi)
-* **Commands** — This menu deals with helping you deal with information more readily, providing ways to import keys, recipients, and prowling into the internal functions of Communiqué.
-* **Help** — This menu does not really do anything except tell you about Communiqué.
+* **File** – This menu deals with file manipulation (something quite helpful when seeking integration with Marconi)
+* **Commands** – This menu deals with helping you deal with information more readily, providing ways to import keys, recipients, and prowling into the internal functions of Communiqué.
+* **Help** – This menu does not really do anything except tell you about Communiqué.
 
 # Communiqué's Recipient Syntax
 
