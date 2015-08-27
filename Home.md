@@ -1,8 +1,9 @@
 Welcome to the Communique wiki!
 
 ## Help
-* [[Using Communiqué]]
-* [[Using Marconi]]
+* [[Using Communiqué]], a graphical client for NationStates's telegram API
+* [[Using Marconi]], a headless client for NationStates's telegram API
 
 ## Documentation
 * [[Versioning]]
+* Most other documentation should be in the JavaDocs provided with the program. The technical operation of Communiqué and Marconi is provided by the JavaTelegram library.
