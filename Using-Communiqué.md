@@ -45,9 +45,9 @@ Communiqué is built to track your recipients and prevent any such accusations o
 
 When your sending-run ends, Communiqué will automatically update your Code pane using the negation symbol to show that certain nations were already sent to. Then, you can save this using the save dialogue and reload it later if you want to continue your campaign.
 
-So, if I complete a campaign for lets say, the Housecat Memorandum, I will have a output file which shows:
+So, if I complete a campaign for lets say, the Housecat Memorandum, I will have an updated code pane which shows:
 
     wa:delegates
     .... all Delegates who received the TG, prefixed with a '/' ....
 
-(along with the saved client key, secret key, and telegram ID). Now, if you want to run the campaign on a headless server, that is easy: [[use Marconi|using Marconi]].
+(along with the saved client key, secret key, and telegram ID). Now, if you want to run the campaign on a headless server, that is easy: [[use Marconi|using Marconi]]. Further edits can be done to the code pane to take actions necessary.
