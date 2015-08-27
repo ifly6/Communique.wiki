@@ -8,7 +8,7 @@ The correct syntax to launch Marconi is:
 
 A better way to launch Marconi, if you are on a Linux machine, is:
 
-    screen java -jar Marconi_xyz.jar Communiqué_configuration_file.txt
+    screen -S Marconi java -jar Marconi_xyz.jar Communiqué_configuration_file.txt
 
 Then, use Control-A-D to leave the screen and leave it running in the background. Type `screen -r` to check on its progress and again use Control-A-D to detach the screen and leave it running in the background.
 
