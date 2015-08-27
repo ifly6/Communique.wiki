@@ -1,4 +1,6 @@
-Marconi is designed for the command-line. Its interface is command-line exclusive. If you do not know how to use the command-line, you should use Communiqué.
+Marconi is designed for the command-line. Its interface is command-line exclusive. If you are not familiar with the command-line, you should not use Marconi and instead, use Communiqué.
+
+![Marconi Screenshot](https://cloud.githubusercontent.com/assets/984052/9523228/edbbad24-4ca6-11e5-963c-41b616dea2a9.png)
 
 # Launching Marconi
 
