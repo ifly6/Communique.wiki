@@ -50,4 +50,4 @@ So, if I complete a campaign for lets say, the Housecat Memorandum, I will have 
     wa:delegates
     .... all Delegates who received the TG, prefixed with a '/' ....
 
-(along with the saved client key, secret key, and telegram ID). Now, if you want to run the campaign on a headless server, that is easy: use Marconi.
+(along with the saved client key, secret key, and telegram ID). Now, if you want to run the campaign on a headless server, that is easy: [[use Marconi|using Marconi]].
