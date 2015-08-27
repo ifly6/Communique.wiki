@@ -41,7 +41,7 @@ So, if I want to send a telegram to myself; but not the nation of Cambigta; all 
 
 # Save Scumming with Communiqué
 
-Because NationStates has quite stringent spam rules which state that no nation may send out more than one campaign telegram for their proposal to the same person, Communiqué is built to track your recipients and prevent any such problems.
+Communiqué is built to track your recipients and prevent any such accusations of spamming if multiple telegrams are accidentally sent to the same recipient for the same purpose.
 
 When your sending-run ends, Communiqué will automatically update your Code pane using the negation symbol to show that certain nations were already sent to. Then, you can save this using the save dialogue and reload it later if you want to continue your campaign.
 
