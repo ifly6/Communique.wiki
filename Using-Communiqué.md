@@ -35,9 +35,9 @@ So, if I want to send a telegram to myself; but not the nation of Cambigta; all 
 
     imperium_anglorum
     /cambigta
-    region->nordic council
     wa:members->region:the rejected realms
     /wa:delegates->region:the rejected realms
+    region->nordic council
 
 # Save Scumming with Communiqué
 
