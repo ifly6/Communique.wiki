@@ -6,4 +6,4 @@ Welcome to the Communique wiki!
 
 ## Documentation
 * [[Versioning]]
-* Most other documentation should be in the JavaDocs provided with the program. The technical operation of Communiqué and Marconi is provided by the [JavaTelegram](https://github.com/iFlyCode/NationStates-JavaTelegram) library.
+* Most other documentation should be in the JavaDocs provided with the program in the source code. The technical operation of Communiqué and Marconi is provided by the [JavaTelegram](https://github.com/iFlyCode/NationStates-JavaTelegram) library.
