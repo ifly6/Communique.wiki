@@ -1,1 +1,1 @@
-Communiqué and Marconi. Automated Telegrams for NationStates.
+Communiqué and Marconi. Automated telegrams for NationStates.
