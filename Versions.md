@@ -1,0 +1,1 @@
+Communique has two version classes.
